@@ -27,3 +27,17 @@
   rows.forEach(function(r,i){r.x=-(r.t.scrollWidth/4)*(i%2);});
   requestAnimationFrame(tick);
 })();
+
+(function(){
+  var dlg=document.getElementById('connector-modal');if(!dlg)return;
+  var form=dlg.querySelector('form'),done=dlg.querySelector('.m-done');
+  function reset(){form.reset();form.hidden=false;done.hidden=true;}
+  function open(e){if(e)e.preventDefault();reset();if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');var f=form.querySelector('input');if(f)f.focus();}
+  function close(){if(dlg.close)dlg.close();else dlg.removeAttribute('open');reset();}
+  document.querySelectorAll('[data-open-connector]').forEach(function(b){b.addEventListener('click',open);});
+  dlg.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',close);});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)close();});
+  dlg.addEventListener('cancel',function(e){e.preventDefault();close();});
+  form.addEventListener('submit',function(e){e.preventDefault();if(!form.checkValidity()){form.reportValidity();return;}form.hidden=true;done.hidden=false;var c=done.querySelector('button');if(c)c.focus();});
+})();
+
