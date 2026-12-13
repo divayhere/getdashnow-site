@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160" width="1040" height="320"><title>Dash</title><rect width="520" height="160" fill="#1618F3"/><g transform="translate(20 20) scale(1.2)"><rect width="100" height="100" rx="22" fill="#1618F3" stroke="#F9F8E6" stroke-width="0"/><path d="M18 74V40Q18 18 40 18H84L70 34H44L30 52V62Z" fill="#F9F8E6"/><path d="M82 26V60Q82 82 60 82H16L30 66H56L70 48V38Z" fill="#F9F8E6"/><circle cx="51" cy="50" r="7" fill="#D6F538"/></g><g transform="translate(160 10)"><defs><mask id="amb"><rect width="340" height="140" fill="#fff"/><circle cx="128" cy="80" r="13" fill="#000"/></mask></defs>
+<g fill="#F9F8E6" stroke="#F9F8E6">
+<path stroke="none" fill-rule="evenodd" d="M18 30H56A40 40 0 0 1 56 110H18ZM40 51H56A19 19 0 0 1 56 89H40Z"/>
+<g mask="url(#amb)" stroke="none"><circle cx="128" cy="80" r="31"/><rect x="150" y="49" width="21" height="61"/></g>
+<path fill="none" stroke-width="17" d="M219 60Q212 50 199 50Q183 50 183 63.5Q183 75 200 79.5Q218 84 218 96.5Q218 110 199 110Q185 110 178 100"/>
+<path fill="none" stroke-width="21" d="M248.5 110V28M248.5 80Q248.5 60 273 60Q296 60 296 82V110"/>
+</g><circle cx="128" cy="80" r="7.5" fill="#D6F538"/></g></svg>

@@ -1,0 +1,63 @@
+{
+  "brand": "Dash",
+  "domain": "getdashnow.com",
+  "palette": {
+    "electricRoyalBlue": "#1618F3",
+    "warmCream": "#F9F8E6",
+    "acidLime": "#D6F538",
+    "ink": "#0B0B1F"
+  },
+  "active": {
+    "favicon": "dash-mark",
+    "navbar": "dash-lockup-transparent",
+    "footer": "dash-mark",
+    "ogImage": "dash-lockup"
+  },
+  "assets": [
+    {
+      "id": "dash-mark",
+      "use": "Square icon, favicon, app icon",
+      "svg": "assets/dash-mark.svg",
+      "png": [
+        "assets/dash-mark-512.png",
+        "assets/favicon-32.png",
+        "assets/apple-touch-icon.png"
+      ],
+      "colors": {
+        "bg": "#1618F3",
+        "mark": "#F9F8E6",
+        "dot": "#D6F538"
+      }
+    },
+    {
+      "id": "dash-wordmark",
+      "use": "Wordmark 'Dash' with lime dot in the 'a'",
+      "svg": "assets/dash-wordmark.svg",
+      "png": [
+        "assets/dash-wordmark.png"
+      ],
+      "colors": {
+        "bg": "#1618F3",
+        "text": "#F9F8E6",
+        "dot": "#D6F538"
+      }
+    },
+    {
+      "id": "dash-lockup",
+      "use": "Horizontal lockup on royal blue (social/OG)",
+      "svg": "assets/dash-lockup.svg",
+      "png": [
+        "assets/dash-lockup.png"
+      ]
+    },
+    {
+      "id": "dash-lockup-transparent",
+      "use": "Horizontal lockup, transparent background, for light navbars",
+      "svg": "assets/dash-lockup-transparent.svg",
+      "png": [
+        "assets/dash-lockup-transparent.png"
+      ]
+    }
+  ],
+  "howToSwap": "Change the 'active' mapping and the matching <img src> / <link rel=icon> in index.html, privacy/index.html and terms/index.html."
+}
