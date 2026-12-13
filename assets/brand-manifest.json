@@ -1,63 +1,58 @@
 {
   "brand": "Dash",
   "domain": "getdashnow.com",
+  "source": "Divay's finalized PNGs, cropped and resized only. No redrawn vectors.",
   "palette": {
-    "electricRoyalBlue": "#1618F3",
-    "warmCream": "#F9F8E6",
-    "acidLime": "#D6F538",
+    "royalBlue": "#1D1FDA",
+    "cream": "#FDF6E2",
+    "lime": "#DCFB45",
     "ink": "#0B0B1F"
   },
+  "note": "Royal blue sampled pixel-for-pixel from the lockup PNG (29,31,218). The wordmark PNG source has a slightly different blue (20,16,218), so it is not used inside the UI.",
   "active": {
-    "favicon": "dash-mark",
-    "navbar": "dash-lockup-transparent",
-    "footer": "dash-mark",
-    "ogImage": "dash-lockup"
+    "navbar": "dash-lockup-nav",
+    "footer": "dash-lockup-nav",
+    "finalSection": "dash-mark-512",
+    "favicon": "favicon-32",
+    "appIcon": "apple-touch-icon",
+    "ogImage": "og-image"
   },
   "assets": [
     {
-      "id": "dash-mark",
-      "use": "Square icon, favicon, app icon",
-      "svg": "assets/dash-mark.svg",
-      "png": [
-        "assets/dash-mark-512.png",
-        "assets/favicon-32.png",
-        "assets/apple-touch-icon.png"
-      ],
-      "colors": {
-        "bg": "#1618F3",
-        "mark": "#F9F8E6",
-        "dot": "#D6F538"
-      }
+      "id": "dash-lockup",
+      "png": "assets/dash-lockup.png",
+      "use": "Full lockup (icon + Dash), cropped from the finalized PNG, 1406x483"
+    },
+    {
+      "id": "dash-lockup-nav",
+      "png": "assets/dash-lockup-nav.png",
+      "use": "Lockup resized for nav and footer badges, 3x"
     },
     {
       "id": "dash-wordmark",
-      "use": "Wordmark 'Dash' with lime dot in the 'a'",
-      "svg": "assets/dash-wordmark.svg",
-      "png": [
-        "assets/dash-wordmark.png"
-      ],
-      "colors": {
-        "bg": "#1618F3",
-        "text": "#F9F8E6",
-        "dot": "#D6F538"
-      }
+      "png": "assets/dash-wordmark.png",
+      "use": "Wordmark 'Dash', cropped from the finalized PNG"
     },
     {
-      "id": "dash-lockup",
-      "use": "Horizontal lockup on royal blue (social/OG)",
-      "svg": "assets/dash-lockup.svg",
-      "png": [
-        "assets/dash-lockup.png"
-      ]
+      "id": "dash-mark-512",
+      "png": "assets/dash-mark-512.png",
+      "use": "Square icon mark, 512x512"
     },
     {
-      "id": "dash-lockup-transparent",
-      "use": "Horizontal lockup, transparent background, for light navbars",
-      "svg": "assets/dash-lockup-transparent.svg",
-      "png": [
-        "assets/dash-lockup-transparent.png"
-      ]
+      "id": "apple-touch-icon",
+      "png": "assets/apple-touch-icon.png",
+      "use": "Square icon mark, 180x180"
+    },
+    {
+      "id": "favicon-32",
+      "png": "assets/favicon-32.png",
+      "use": "Square icon mark, 32x32"
+    },
+    {
+      "id": "og-image",
+      "png": "assets/og-image.png",
+      "use": "Social share image, 1200x630, lockup centered on exact royal blue"
     }
   ],
-  "howToSwap": "Change the 'active' mapping and the matching <img src> / <link rel=icon> in index.html, privacy/index.html and terms/index.html."
+  "howToSwap": "Replace the PNGs in assets/ and keep the file names. Update --blue in styles.css if the logo blue changes."
 }
