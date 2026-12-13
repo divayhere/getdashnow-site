@@ -136,6 +136,8 @@ section{padding:100px 0}
 .field span{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
 .field input{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(11,11,31,.14);background:#fff;font:inherit;font-size:15px;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s}
 .field input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(29,31,218,.14)}
+.m-err{margin:0 0 10px;padding:10px 12px;border-radius:10px;background:#fdecec;color:#9b1c1c;font-size:13.5px;line-height:1.4;text-align:left}
+.m-err[hidden]{display:none}
 .modal .btn{width:100%;justify-content:center;padding:14px 18px;font-size:15.5px;border:0;cursor:pointer;font-family:inherit;margin-top:6px}
 .m-done{text-align:center;padding:8px 0 0}
 .m-check{width:52px;height:52px;border-radius:50%;background:var(--lime);display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
