@@ -59,6 +59,9 @@ section{padding:100px 0}
 .src-list span{color:var(--muted);font-size:14px;text-align:right}
 .src-list li:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 3px rgba(220,251,69,.3);flex:none;order:-1;margin-right:-4px}
 .src-list b{flex:1}
+.src-main{flex:1;display:flex;flex-direction:column;gap:4px}
+.src-main b{flex:none}
+.src-main small{color:var(--muted);font-size:13px;line-height:1.35}
 .steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
 .soon{padding-top:20px}
 .feature{position:relative;overflow:hidden;background:var(--blue);color:var(--cream);border-radius:32px;padding:72px 64px}
