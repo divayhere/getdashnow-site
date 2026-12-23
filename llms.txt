@@ -1,16 +1,16 @@
 # Dash
 
-> Dash is a B2B distribution service that matches public buyer requests to suppliers and helps them prepare quotes. Matches arrive on WhatsApp. Suppliers approve each quote and buyer message. Multiple suppliers may qualify. The Dedicated AI Sales Rep is coming soon.
+> Dash is an AI-powered B2B distribution service that helps suppliers find buyer requests, negotiate terms and follow up for orders. Buyer requests arrive on WhatsApp. Suppliers approve each quote and buyer message. Multiple suppliers may qualify. The Dedicated AI Sales Rep is coming soon.
 
 ## Supplier resources
 
-- [Home](https://getdashnow.com/): Dash uses AI to match public buyer requests to what you supply. Get matches on WhatsApp, decide which ones to pursue and approve each quote.
-- [For suppliers](https://getdashnow.com/suppliers/): Write a supplier brief, set order preferences and see how Dash matches public buyer requests to your business on WhatsApp.
-- [How it works](https://getdashnow.com/how-it-works/): Follow an example from AI matching on WhatsApp to a quote, a discount request and your approval. See when to pursue an order or skip it.
-- [Buyer request examples](https://getdashnow.com/buyer-notices/): See three closed UK procurement notices. Check what each buyer wanted, how the request changed and when a supplier should skip it.
-- [Sources and coverage](https://getdashnow.com/coverage/): Check public tenders, marketplace RFQs and buyer signals. Learn how to verify deadlines, cross-border eligibility and the scope of Dash industry search.
-- [Answers](https://getdashnow.com/answers/): Get answers about Dash buyer matching, WhatsApp messages, quotes, approvals, privacy, opt-outs and early access to the Dedicated AI Sales Rep.
-- [About Dash](https://getdashnow.com/about/): Learn what Dash does for suppliers, how AI helps find public buyer requests, who approves offers and how to contact the team.
+- [Home](https://getdashnow.com/): Dash finds B2B buyer requests and helps you negotiate price and delivery terms and follow up for orders. Start on WhatsApp.
+- [For suppliers](https://getdashnow.com/suppliers/): Tell Dash what you supply and where you deliver. Review buyer requests on WhatsApp, approve quotes and get help with negotiations and follow-up.
+- [How it works](https://getdashnow.com/how-it-works/): See how Dash checks buyer requests, helps you prepare and negotiate an offer, and follows up. Try a sample deal through to a purchase order.
+- [Buyer request examples](https://getdashnow.com/buyer-notices/): Follow a sample negotiation through to a purchase order. Read three closed UK procurement notices and see why a supplier might skip a request.
+- [Sources and coverage](https://getdashnow.com/coverage/): See where Dash looks for public buyer requests and what to check before selling into a new market. Search the directory by what you supply.
+- [Answers](https://getdashnow.com/answers/): Find answers about starting on WhatsApp, checking buyer requests, approving offers, following up and how Dash uses messages.
+- [About Dash](https://getdashnow.com/about/): Dash helps manufacturers, traders and other suppliers find buyer requests, negotiate terms and follow up for orders. See what suppliers approve.
 - [Privacy Policy](https://getdashnow.com/privacy/): Learn how Dash uses your business details and WhatsApp messages, and how to request a copy or deletion of your data.
 - [Terms of Service](https://getdashnow.com/terms/): Read the terms for using Dash to find buyers, review proposals and receive business messages on WhatsApp.
 

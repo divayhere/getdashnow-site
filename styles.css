@@ -104,6 +104,7 @@ h1 span { color:var(--blue) }
 .steps ol { counter-reset:steps; margin:36px 0 19px }
 .steps li { counter-increment:steps; position:relative; padding:0 0 26px 56px }
 .steps li:last-child { padding-bottom:0 }
+.journey-guide { margin-top:12px }
 .steps li::before { content:counter(steps); position:absolute; left:0; top:0; background:var(--frost); color:var(--blue); width:36px; height:36px; display:grid; place-items:center; font:600 17px var(--heading); border-radius:50% }
 .steps li:not(:last-child)::after { content:""; position:absolute; left:18px; top:41px; bottom:5px; border-left:1px dashed var(--line) }
 .steps li p,.signals p,.soon p:not(.label),details p { margin-top:7px; color:var(--muted); line-height:1.5; max-width:31em }
@@ -169,6 +170,7 @@ details p { margin:0 0 24px }
 details a,.legal a,dialog a,noscript a { color:var(--blue); text-decoration:underline; text-underline-offset:3px }
 .final { padding:clamp(64px,7.5vw,130px) 0 }
 .final h2 { min-width:0; overflow-wrap:anywhere; color:var(--cream); font-size:clamp(48px,5vw,86px) }
+.final .start-note { margin-top:16px; max-width:36ch; font-size:clamp(16px,1.6vw,21px) }
 .foot { gap:24px; padding-block:38px; font-size:15px; flex-wrap:wrap }
 .foot .brand { width:106px; margin-right:12px }
 .foot small { margin-left:auto; color:var(--muted); font-size:14px }
@@ -361,10 +363,9 @@ dialog .error { color:var(--error) }
 .lane img { width:100%; max-width:85px; height:86px; padding:21px 0; object-fit:contain; margin:auto; filter:grayscale(1) }
 .wall::before { content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(ellipse 49% 56% at 50% 50%,#fff 0 55%,#fffe 67%,#fff0 100%) }
 .invitation { max-width:760px; width:67%; padding:82px 0; text-align:center }
-.invitation .label { justify-content:center }
 .invitation h2 { font-size:clamp(40px,4.2vw,68px) }
 .invitation h2 span { color:var(--blue) }
-.invitation .label + h2 + p { max-width:28em; margin:22px auto 27px; color:var(--muted); font-size:clamp(17px,1.35vw,21px) }
+.invitation h2 + p { max-width:28em; margin:22px auto 27px; color:var(--muted); font-size:clamp(17px,1.35vw,21px) }
 .motion { position:absolute; bottom:18px; right:18px; padding:11px; width:44px; height:44px; background:white; color:var(--blue); border:1px solid var(--line); border-radius:50% }
 .motion:hover { background:var(--frost) }
 .paused .motion svg:first-child,.wall:not(.paused) .motion svg:last-child { display:none }
@@ -374,13 +375,6 @@ dialog .error { color:var(--error) }
   .paused .lane,.away .lane { animation-play-state:paused }
 }
 @media(prefers-reduced-motion:reduce) { .motion { display:none } }
-.notice { width:min(550px,92%) }
-.notice .label { margin-top:0 }
-.notice-by,.notice-fine { color:var(--muted); font-size:15px }
-.notice-by { border-bottom:1px solid var(--line); padding-bottom:16px }
-.notice a { display:inline-block; font-weight:600 }
-.notice strong { font-weight:650 }
-
 /* The same port at night. Both examples use the visitor's local choices. */
 .night { position:relative; isolation:isolate; overflow:hidden; color:white; background:linear-gradient(164deg,#090b30 11%,#111458 58%,#2520c5 90%,#978efe 126%) }
 .nightport { position:absolute; inset:0; z-index:-1; mix-blend-mode:screen; opacity:.62 }
@@ -421,8 +415,9 @@ dialog .error { color:var(--error) }
 .report .button { width:100%; min-height:52px }
 .report .button svg { width:18px }
 #demo-name { max-width:53%; overflow-wrap:anywhere; text-align:end }
-.outcome button { font-size:15px }
-.outcome button[data-counter] { background:var(--blue); color:white; flex:1.4 }
+.outcome button { font-size:15px; min-height:44px }
+.outcome { flex-wrap:wrap }
+.outcome button[data-counter] { background:var(--blue); color:white; flex:1 0 100% }
 .outcome button[data-counter]:hover { background:var(--ink) }
 @media(max-width:1180px) {
   #links { gap:20px }
@@ -458,7 +453,7 @@ dialog .error { color:var(--error) }
   .lane img { height:66px; padding-block:18px }
   .invitation { width:92%; padding:112px 0 123px }
   .invitation h2 { font-size:clamp(33px,8.4vw,48px) }
-  .invitation .label + h2 + p { margin:18px auto 24px; font-size:16px; max-width:25em }
+  .invitation h2 + p { margin:18px auto 24px; font-size:16px; max-width:25em }
   .invitation .button { padding:12px 18px; font-size:15px; min-height:48px }
   .motion { bottom:9px; right:9px }
   .wall::before { background:linear-gradient(transparent 4%,#fffe 21%,white 30% 69%,#fffe 76%,transparent 95%) }
