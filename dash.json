@@ -1,0 +1,61 @@
+{
+  "name": "Dash",
+  "url": "https://getdashnow.com/",
+  "contact": "hello@getdashnow.com",
+  "description": "Dash is a B2B distribution service that matches public buyer requests to suppliers and helps them prepare quotes.",
+  "service": {
+    "channel": "WhatsApp",
+    "start": "https://wa.me/917703808101?text=Hi%20Dash",
+    "approval": "Suppliers approve quotes, changes to prices and buyer messages. Several suppliers can qualify for the same request.",
+    "dedicated_ai_sales_rep": "coming soon",
+    "examples": "The website demos are simulations. The public buyer examples are closed."
+  },
+  "pages": [
+    {
+      "name": "Home",
+      "url": "https://getdashnow.com/",
+      "description": "Dash uses AI to match public buyer requests to what you supply. Get matches on WhatsApp, decide which ones to pursue and approve each quote."
+    },
+    {
+      "name": "For suppliers",
+      "url": "https://getdashnow.com/suppliers/",
+      "description": "Write a supplier brief, set order preferences and see how Dash matches public buyer requests to your business on WhatsApp."
+    },
+    {
+      "name": "How it works",
+      "url": "https://getdashnow.com/how-it-works/",
+      "description": "Follow an example from AI matching on WhatsApp to a quote, a discount request and your approval. See when to pursue an order or skip it."
+    },
+    {
+      "name": "Buyer request examples",
+      "url": "https://getdashnow.com/buyer-notices/",
+      "description": "See three closed UK procurement notices. Check what each buyer wanted, how the request changed and when a supplier should skip it."
+    },
+    {
+      "name": "Sources and coverage",
+      "url": "https://getdashnow.com/coverage/",
+      "description": "Check public tenders, marketplace RFQs and buyer signals. Learn how to verify deadlines, cross-border eligibility and the scope of Dash industry search."
+    },
+    {
+      "name": "Answers",
+      "url": "https://getdashnow.com/answers/",
+      "description": "Get answers about Dash buyer matching, WhatsApp messages, quotes, approvals, privacy, opt-outs and early access to the Dedicated AI Sales Rep."
+    },
+    {
+      "name": "About Dash",
+      "url": "https://getdashnow.com/about/",
+      "description": "Learn what Dash does for suppliers, how AI helps find public buyer requests, who approves offers and how to contact the team."
+    },
+    {
+      "name": "Privacy Policy",
+      "url": "https://getdashnow.com/privacy/",
+      "description": "Learn how Dash uses your business details and WhatsApp messages, and how to request a copy or deletion of your data."
+    },
+    {
+      "name": "Terms of Service",
+      "url": "https://getdashnow.com/terms/",
+      "description": "Read the terms for using Dash to find buyers, review proposals and receive business messages on WhatsApp."
+    }
+  ],
+  "archived_examples": "https://getdashnow.com/buyer-notices/examples.json"
+}

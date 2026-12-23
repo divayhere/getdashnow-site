@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dash - Your B2B Distributor</title>
-<meta name="description" content="Dash finds buyers for your business anywhere in the world, qualifies each deal, handles proposals and negotiations, and takes orders all the way to closure. Right from WhatsApp.">
+<title>Dash - Your AI distributor for B2B sales</title>
+<meta name="description" content="Dash uses AI to match public buyer requests to what you supply. Get matches on WhatsApp, decide which ones to pursue and approve each quote.">
 <link rel="canonical" href="https://getdashnow.com/">
-<meta property="og:title" content="Dash - Your B2B Distributor">
-<meta property="og:description" content="Dash finds buyers for your business anywhere in the world, qualifies each deal, handles proposals and negotiations, and takes orders all the way to closure. Right from WhatsApp.">
+<meta property="og:title" content="Dash - Your AI distributor for B2B sales">
+<meta property="og:description" content="Dash uses AI to match public buyer requests to what you supply. Get matches on WhatsApp, decide which ones to pursue and approve each quote.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://getdashnow.com/">
 <meta property="og:image" content="https://getdashnow.com/assets/og-image.png">
@@ -19,185 +19,692 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="/assets/dash-mark-512.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/styles.css">
+<meta property="og:site_name" content="Dash">
+<meta property="og:locale" content="en_US">
+<meta property="og:image:alt" content="Dash">
+<meta name="twitter:title" content="Dash - Your AI distributor for B2B sales">
+<meta name="twitter:description" content="Dash uses AI to match public buyer requests to what you supply. Get matches on WhatsApp, decide which ones to pursue and approve each quote.">
+<link rel="preload" href="/assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v=2">
   <meta name="facebook-domain-verification" content="sc6v7mumh50gw93ruvjwf2e159r5ny" />
+<noscript><style>
+  button.menu, [data-open-connector], .choices, .switcher, .caption, div.search,.demo-note { display:none }
+  @media (max-width:985px) {
+    .nav { position:static }
+    .nav-inner { height:auto; flex-wrap:wrap; padding-block:12px }
+    #links { display:flex; position:static; order:3; gap:4px 14px; flex-wrap:wrap; width:100%; background:none; border:0; box-shadow:none; padding:0 }
+    #links a { border:0; padding:4px 0; font-size:14px }
+  }
+</style></noscript>
+<link rel="alternate" type="application/json" href="/dash.json" title="Dash service and page directory">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://getdashnow.com/#organization",
+      "name": "Dash",
+      "url": "https://getdashnow.com/",
+      "logo": "https://getdashnow.com/assets/dash-mark-512.png",
+      "email": "hello@getdashnow.com",
+      "description": "Dash is a B2B distribution service that matches public buyer requests to suppliers and helps them prepare quotes."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://getdashnow.com/#website",
+      "name": "Dash",
+      "url": "https://getdashnow.com/",
+      "publisher": {
+        "@id": "https://getdashnow.com/#organization"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://getdashnow.com/#page",
+      "name": "Dash - Your AI distributor for B2B sales",
+      "url": "https://getdashnow.com/",
+      "description": "Dash uses AI to match public buyer requests to what you supply. Get matches on WhatsApp, decide which ones to pursue and approve each quote.",
+      "isPartOf": {
+        "@id": "https://getdashnow.com/#website"
+      },
+      "inLanguage": "en",
+      "about": {
+        "@id": "https://getdashnow.com/#distribution"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://getdashnow.com/#distribution",
+      "serviceType": "B2B distribution and buyer matching",
+      "name": "Dash",
+      "provider": {
+        "@id": "https://getdashnow.com/#organization"
+      },
+      "url": "https://getdashnow.com/how-it-works/"
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top">
-  <div class="wrap nav-in">
-    <a class="brand" href="/" aria-label="Dash home"><span class="logo-pill"><img src="/assets/dash-lockup-nav.png" alt="Dash" width="113" height="39"></span></a>
-    <nav class="links" aria-label="Primary">
+  <div class="wrap nav-inner">
+    <a class="brand" href="/" aria-label="Dash home"><img src="/assets/dash-lockup-nav.png" width="384" height="132" alt="Dash"></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /> </svg><svg class="icon x" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg></button>
+    <nav id="links" aria-label="Main">
+      <a href="#matching">AI matching</a>
       <a href="#how">How it works</a>
       <a href="#industries">Industries</a>
-      <a href="#dedicated-ai-sales-rep">Dedicated AI Sales Rep</a>
+      <a href="#sources">Buyer sources</a>
       <a href="#plug-in">For enterprise</a>
     </nav>
-    <a class="btn btn-primary btn-sm" href="https://wa.me/917703808101?text=Hi%20Dash" target="_blank" rel="noopener">Start on WhatsApp</a>
+    <a class="button nav-cta" target="_blank" rel="noopener" href="https://wa.me/917703808101?text=Hi%20Dash"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg><span>Start on WhatsApp</span></a>
   </div>
 </header>
-<main>
-<section class="hero">
-  <div class="wrap">
-    <span class="pill"><i class="dot"></i>Built for B2B suppliers</span>
-    <h1>Your B2B Distributor.</h1>
-    <p class="lede">Dash finds buyers for your business anywhere in the world, qualifies each deal, handles proposals and negotiations, and takes orders all the way to closure. Right from WhatsApp.</p>
-    <div class="cta-row">
-      <a class="btn btn-primary btn-lg" href="https://wa.me/917703808101?text=Hi%20Dash" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>Start on WhatsApp</a>
-      <span class="note">No account needed. Just say hi.</span>
-    </div>
-    <div class="cards3">
-      <article class="card reveal"><span class="num">01</span><h3>Finds buyers</h3><p>Dash finds companies that need what you sell, anywhere in the world.</p></article>
-      <article class="card reveal"><span class="num">02</span><h3>Works every deal</h3><p>Dash qualifies the buyer, sends proposals, follows up and negotiates.</p></article>
-      <article class="card reveal"><span class="num">03</span><h3>Closes orders</h3><p>You approve the deals. Dash takes them all the way to closure.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="ent" id="enterprise-demand">
-  <div class="wrap">
-    <div class="ent-card">
-      <div class="logo-matrix" aria-hidden="true"><div class="lm-col"><div class="lm-track" style="--d:34s;--o:-0s"><div class="lm-cell"><img src="/assets/enterprise-logos/international-paper.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/the-hershey-company.png" alt="" width="64" height="23" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/basf.png" alt="" width="64" height="23" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/air-liquide.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/barrick-mining-corporation.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/univar-solutions.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/grupo-bimbo.png" alt="" width="52" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/emaar-properties.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/h-m-hennes-mauritz-ab.png" alt="" width="36" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/magna-international.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/the-goodyear-tire-rubber-company.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/carlsberg-group.png" alt="" width="43" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/rakuten-group.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/international-paper.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/the-hershey-company.png" alt="" width="64" height="23" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/basf.png" alt="" width="64" height="23" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/air-liquide.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/barrick-mining-corporation.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/univar-solutions.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/grupo-bimbo.png" alt="" width="52" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/emaar-properties.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/h-m-hennes-mauritz-ab.png" alt="" width="36" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/magna-international.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/the-goodyear-tire-rubber-company.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/carlsberg-group.png" alt="" width="43" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/rakuten-group.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div></div></div><div class="lm-col"><div class="lm-track" style="--d:29s;--o:-7s"><div class="lm-cell"><img src="/assets/enterprise-logos/baker-hughes-company.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/agco-corporation.png" alt="" width="64" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/jacobs-solutions.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/expeditors-international-of-washington.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/heineken.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/sabic.png" alt="" width="45" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/boston-scientific.png" alt="" width="64" height="22" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/fedex-corporation.png" alt="" width="64" height="23" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/embraer.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/marriott-international.png" alt="" width="64" height="20" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/novartis.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/jones-lang-lasalle.png" alt="" width="53" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/adidas.png" alt="" width="40" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/baker-hughes-company.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/agco-corporation.png" alt="" width="64" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/jacobs-solutions.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/expeditors-international-of-washington.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/heineken.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/sabic.png" alt="" width="45" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/boston-scientific.png" alt="" width="64" height="22" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/fedex-corporation.png" alt="" width="64" height="23" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/embraer.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/marriott-international.png" alt="" width="64" height="20" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/novartis.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/jones-lang-lasalle.png" alt="" width="53" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/adidas.png" alt="" width="40" height="24" loading="lazy" decoding="async"></div></div></div><div class="lm-col"><div class="lm-track" style="--d:37s;--o:-14s"><div class="lm-cell"><img src="/assets/enterprise-logos/denso-corporation.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/bayer.png" alt="" width="24" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/alibaba-group.png" alt="" width="64" height="8" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/larsen-toubro.png" alt="" width="24" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/merck-co.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/sony-group-corporation.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/turner-construction-company.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/lonza-group.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/cma-cgm-group.png" alt="" width="39" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/lufthansa-group.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/volvo-group.png" alt="" width="64" height="5" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/nutrien.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/whirlpool-corporation.png" alt="" width="64" height="21" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/denso-corporation.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/bayer.png" alt="" width="24" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/alibaba-group.png" alt="" width="64" height="8" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/larsen-toubro.png" alt="" width="24" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/merck-co.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/sony-group-corporation.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/turner-construction-company.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/lonza-group.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/cma-cgm-group.png" alt="" width="39" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/lufthansa-group.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/volvo-group.png" alt="" width="64" height="5" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/nutrien.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/whirlpool-corporation.png" alt="" width="64" height="21" loading="lazy" decoding="async"></div></div></div><div class="lm-col"><div class="lm-track" style="--d:31s;--o:-21s"><div class="lm-cell"><img src="/assets/enterprise-logos/linde-plc.png" alt="" width="52" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/thermo-fisher-scientific.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/sysco-corporation.png" alt="" width="61" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/haier-smart-home.png" alt="" width="64" height="20" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/lg-electronics.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/cargill.png" alt="" width="53" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/cisco-systems.png" alt="" width="45" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/mcdonald-s-corporation.png" alt="" width="27" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/lockheed-martin.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/l-or-al.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/gensler.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/alcoa-corporation.png" alt="" width="26" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/psa-international.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/linde-plc.png" alt="" width="52" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/thermo-fisher-scientific.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/sysco-corporation.png" alt="" width="61" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/haier-smart-home.png" alt="" width="64" height="20" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/lg-electronics.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/cargill.png" alt="" width="53" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/cisco-systems.png" alt="" width="45" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/mcdonald-s-corporation.png" alt="" width="27" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/lockheed-martin.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/l-or-al.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/gensler.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/alcoa-corporation.png" alt="" width="26" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/psa-international.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div></div></div><div class="lm-col"><div class="lm-track" style="--d:26s;--o:-2s"><div class="lm-cell"><img src="/assets/enterprise-logos/hyundai-motor-company.png" alt="" width="64" height="8" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/a-p-moller-maersk.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/illinois-tool-works.png" alt="" width="64" height="22" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/cemex.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/vestas-wind-systems.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/danone.png" alt="" width="21" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/kuehne-nagel.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/schneider-electric.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/dhl-group.png" alt="" width="64" height="17" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/michelin.png" alt="" width="53" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/henkel.png" alt="" width="43" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/delta-air-lines.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/diageo.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/hyundai-motor-company.png" alt="" width="64" height="8" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/a-p-moller-maersk.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/illinois-tool-works.png" alt="" width="64" height="22" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/cemex.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/vestas-wind-systems.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/danone.png" alt="" width="21" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/kuehne-nagel.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/schneider-electric.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/dhl-group.png" alt="" width="64" height="17" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/michelin.png" alt="" width="53" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/henkel.png" alt="" width="43" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/delta-air-lines.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/diageo.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div></div></div><div class="lm-col"><div class="lm-track" style="--d:35s;--o:-0s"><div class="lm-cell"><img src="/assets/enterprise-logos/the-kroger-co.png" alt="" width="64" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/fanuc-corporation.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/intel-corporation.png" alt="" width="61" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/mercadolibre-inc.png" alt="" width="26" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/asml-holding.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/hapag-lloyd.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/teva-pharmaceutical-industries.png" alt="" width="64" height="22" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/ericsson.png" alt="" width="27" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/unilever.png" alt="" width="22" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/hon-hai-precision-industry.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/arcelormittal.png" alt="" width="58" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/daimler-truck.png" alt="" width="64" height="5" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/anheuser-busch-inbev.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/the-kroger-co.png" alt="" width="64" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/fanuc-corporation.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/intel-corporation.png" alt="" width="61" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/mercadolibre-inc.png" alt="" width="26" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/asml-holding.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/hapag-lloyd.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/teva-pharmaceutical-industries.png" alt="" width="64" height="22" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/ericsson.png" alt="" width="27" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/unilever.png" alt="" width="22" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/hon-hai-precision-industry.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/arcelormittal.png" alt="" width="58" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/daimler-truck.png" alt="" width="64" height="5" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/anheuser-busch-inbev.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div></div></div><div class="lm-col"><div class="lm-track" style="--d:30s;--o:-12s"><div class="lm-cell"><img src="/assets/enterprise-logos/kubota-corporation.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/alstom.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/the-coca-cola-company.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/deere-company.png" alt="" width="36" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/veolia-environnement.png" alt="" width="64" height="15" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/archer-daniels-midland-company.png" alt="" width="32" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/northrop-grumman.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/iberdrola.png" alt="" width="64" height="16" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/hca-healthcare.png" alt="" width="53" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/deutsche-bahn.png" alt="" width="37" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/sodexo.png" alt="" width="64" height="20" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/tesco.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/petrobras.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/kubota-corporation.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/alstom.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/the-coca-cola-company.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/deere-company.png" alt="" width="36" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/veolia-environnement.png" alt="" width="64" height="15" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/archer-daniels-midland-company.png" alt="" width="32" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/northrop-grumman.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/iberdrola.png" alt="" width="64" height="16" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/hca-healthcare.png" alt="" width="53" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/deutsche-bahn.png" alt="" width="37" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/sodexo.png" alt="" width="64" height="20" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/tesco.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/petrobras.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div></div></div><div class="lm-col"><div class="lm-track" style="--d:38s;--o:-11s"><div class="lm-cell"><img src="/assets/enterprise-logos/pepsico.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/sonepar.png" alt="" width="64" height="15" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/midea-group.png" alt="" width="61" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/glencore.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/stryker-corporation.png" alt="" width="64" height="16" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/flex-ltd.png" alt="" width="58" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/hitachi-energy.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/safran.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/contemporary-amperex-technology.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/reckitt.png" alt="" width="46" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/accor.png" alt="" width="29" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/mars-incorporated.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/toyota-motor-corporation.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/pepsico.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/sonepar.png" alt="" width="64" height="15" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/midea-group.png" alt="" width="61" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/glencore.png" alt="" width="64" height="11" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/stryker-corporation.png" alt="" width="64" height="16" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/flex-ltd.png" alt="" width="58" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/hitachi-energy.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/safran.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/contemporary-amperex-technology.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/reckitt.png" alt="" width="46" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/accor.png" alt="" width="29" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/mars-incorporated.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/toyota-motor-corporation.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div></div></div><div class="lm-col"><div class="lm-track" style="--d:28s;--o:-0s"><div class="lm-cell"><img src="/assets/enterprise-logos/ryder-system.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/pirelli-c-s-p-a.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/inditex.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/jabil.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/mediterranean-shipping-company.png" alt="" width="27" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/jd-com.png" alt="" width="30" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/nokia-corporation.png" alt="" width="64" height="15" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/saudi-aramco.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/starbucks-corporation.png" alt="" width="23" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/at-t-inc.png" alt="" width="58" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/syngenta-group.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/asahi-group-holdings.png" alt="" width="61" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/bae-systems.png" alt="" width="64" height="6" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/ryder-system.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/pirelli-c-s-p-a.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/inditex.png" alt="" width="64" height="13" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/jabil.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/mediterranean-shipping-company.png" alt="" width="27" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/jd-com.png" alt="" width="30" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/nokia-corporation.png" alt="" width="64" height="15" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/saudi-aramco.png" alt="" width="64" height="18" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/starbucks-corporation.png" alt="" width="23" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/at-t-inc.png" alt="" width="58" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/syngenta-group.png" alt="" width="64" height="19" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/asahi-group-holdings.png" alt="" width="61" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/bae-systems.png" alt="" width="64" height="6" loading="lazy" decoding="async"></div></div></div><div class="lm-col"><div class="lm-track" style="--d:33s;--o:-30s"><div class="lm-cell"><img src="/assets/enterprise-logos/pfizer.png" alt="" width="58" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/cnh-industrial.png" alt="" width="41" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/the-boeing-company.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/verizon-communications.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/medtronic.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/flowserve-corporation.png" alt="" width="64" height="23" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/carrefour.png" alt="" width="37" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/nestl.png" alt="" width="23" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/equinix.png" alt="" width="49" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/nucor-corporation.png" alt="" width="64" height="8" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/dow-inc.png" alt="" width="64" height="22" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/daikin-industries.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/exxon-mobil-corporation.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/pfizer.png" alt="" width="58" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/cnh-industrial.png" alt="" width="41" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/the-boeing-company.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/verizon-communications.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/medtronic.png" alt="" width="64" height="10" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/flowserve-corporation.png" alt="" width="64" height="23" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/carrefour.png" alt="" width="37" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/nestl.png" alt="" width="23" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/equinix.png" alt="" width="49" height="24" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/nucor-corporation.png" alt="" width="64" height="8" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/dow-inc.png" alt="" width="64" height="22" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/daikin-industries.png" alt="" width="64" height="14" loading="lazy" decoding="async"></div><div class="lm-cell"><img src="/assets/enterprise-logos/exxon-mobil-corporation.png" alt="" width="64" height="12" loading="lazy" decoding="async"></div></div></div></div>
-      <div class="ent-veil" aria-hidden="true"></div>
-      <div class="ent-in">
-        <p class="eyebrow">Global demand</p>
-        <h2>Built to connect suppliers with global enterprise demand</h2>
-        <p class="sub">Verified manufacturers and traders receive live buyer requirements across 100+ industries.</p>
-        <span class="ent-net"><i class="dot"></i>Join a network of 50,000+ suppliers</span>
-        <div class="ent-cta">
-          <a class="btn btn-primary btn-lg" href="https://wa.me/917703808101?text=Hi%20Dash" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>Join on WhatsApp</a>
-          <a class="btn-link" href="#plug-in">Plug into the network</a>
+<main id="main">
+  <section class="hero" aria-labelledby="intro">
+    <picture class="harbor">
+      <source media="(max-width: 985px)" srcset="/assets/harbor-small.webp">
+      <img src="/assets/harbor.webp" alt="" width="2172" height="724" fetchpriority="high">
+    </picture>
+    <div class="wrap hero-inner">
+      <div class="pitch">
+        <p class="eyeline"><svg class="icon globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /> </svg> B2B distribution for suppliers</p>
+        <h1 id="intro">Your own <br><span>AI distributor.</span></h1>
+        <p class="lead">Dash looks for buyers while you sleep. It checks requests against your catalog and sends matches to WhatsApp. Get help with quotes, follow-ups and negotiations on your terms.</p>
+        <div class="actions">
+          <a class="button " target="_blank" rel="noopener" href="https://wa.me/917703808101?text=Hi%20Dash"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg><span>Start on WhatsApp</span></a>
+          <a class="try" href="#matching"><svg class="icon circle-play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z" /> <circle cx="12" cy="12" r="10" /> </svg> Try AI matching</a>
         </div>
+        <p class="micro">No coding. No AI setup. Send "Hi Dash".</p>
+      </div>
+      <div class="rig" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 985px)" srcset="/assets/cargo-small.webp">
+          <img src="/assets/cargo.webp" alt="" width="1402" height="1122" fetchpriority="high">
+        </picture>
+        <img class="badge" src="/assets/dash-lockup-nav.png" alt="" width="384" height="132">
+      </div>
+      <a class="ticket" href="#example" data-sample="0">
+        <span class="parcel"><svg class="icon package" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /> <path d="M12 22V12" /> <polyline points="3.29 7 12 12 20.71 7" /> <path d="m7.5 4.27 9 5.15" /> </svg></span>
+        <span><small>Sample AI match · 5:30 am</small><b>10,000 corrugated boxes</b><span class="where"><svg class="icon map-pin" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /> </svg> Austin, Texas</span></span>
+        <svg class="icon arrow-down-right" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7 7 10 10" /> <path d="M17 7v10H7" /> </svg>
+      </a>
+    </div>
+  </section>
+
+  <nav class="trades" aria-label="Explore sample buyer requests by industry">
+    <div class="wrap belt">
+      <a href="#example" data-sample="0"><svg class="icon package-open" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-9" /> <path d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.66 1.66 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" /> <path d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" /> <path d="M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.64 1.64 0 0 0 1.63 0z" /> </svg> Packaging</a>
+      <a href="#example" data-sample="1"><svg class="icon cog" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10.27 7 3.34" /> <path d="m11 13.73-4 6.93" /> <path d="M12 22v-2" /> <path d="M12 2v2" /> <path d="M14 12h8" /> <path d="m17 20.66-1-1.73" /> <path d="m17 3.34-1 1.73" /> <path d="M2 12h2" /> <path d="m20.66 17-1.73-1" /> <path d="m20.66 7-1.73 1" /> <path d="m3.34 17 1.73-1" /> <path d="m3.34 7 1.73 1" /> <circle cx="12" cy="12" r="2" /> <circle cx="12" cy="12" r="8" /> </svg> Machining</a>
+      <a href="#example" data-sample="2"><svg class="icon shirt" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23" /> </svg> Textiles</a>
+      <a href="#example" data-sample="3"><svg class="icon cpu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v2" /> <path d="M12 2v2" /> <path d="M17 20v2" /> <path d="M17 2v2" /> <path d="M2 12h2" /> <path d="M2 17h2" /> <path d="M2 7h2" /> <path d="M20 12h2" /> <path d="M20 17h2" /> <path d="M20 7h2" /> <path d="M7 20v2" /> <path d="M7 2v2" /> <rect x="4" y="4" width="16" height="16" rx="2" /> <rect x="8" y="8" width="8" height="8" rx="1" /> </svg> Electronics</a>
+      <a href="#example" data-sample="4"><svg class="icon hard-hat" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5" /> <path d="M14 6a6 6 0 0 1 6 6v3" /> <path d="M4 15v-3a6 6 0 0 1 6-6" /> <rect x="2" y="15" width="20" height="4" rx="1" /> </svg> Construction</a>
+      <a href="#example" data-sample="5"><svg class="icon wheat" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22 16 8" /> <path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /> <path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /> <path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94" /> <path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4" /> <path d="M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /> <path d="M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /> <path d="M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0" /> </svg> Food &amp; beverage</a>
+    </div>
+  </nav>
+
+  <section class="world wrap" id="enterprise-demand" aria-labelledby="world-title">
+    <div class="wall">
+      <div class="matrix" aria-hidden="true">
+        <template id="logo-columns">
+          <div class="lane" style="--speed:43s;--phase:-3s">
+            <div>
+              <img src="/assets/enterprise-logos/international-paper.png" alt="" width="64" height="13" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/the-hershey-company.png" alt="" width="64" height="23" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/basf.png" alt="" width="64" height="23" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/air-liquide.png" alt="" width="64" height="12" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/barrick-mining-corporation.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/univar-solutions.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/grupo-bimbo.png" alt="" width="52" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/emaar-properties.png" alt="" width="64" height="13" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/h-m-hennes-mauritz-ab.png" alt="" width="36" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/magna-international.png" alt="" width="64" height="13" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/the-goodyear-tire-rubber-company.png" alt="" width="64" height="11" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/carlsberg-group.png" alt="" width="43" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/rakuten-group.png" alt="" width="64" height="19" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="lane" style="--speed:51s;--phase:-9s">
+            <div>
+              <img src="/assets/enterprise-logos/baker-hughes-company.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/agco-corporation.png" alt="" width="64" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/jacobs-solutions.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/expeditors-international-of-washington.png" alt="" width="64" height="19" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/heineken.png" alt="" width="64" height="11" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/sabic.png" alt="" width="45" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/boston-scientific.png" alt="" width="64" height="22" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/fedex-corporation.png" alt="" width="64" height="23" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/embraer.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/marriott-international.png" alt="" width="64" height="20" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/novartis.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/jones-lang-lasalle.png" alt="" width="53" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/adidas.png" alt="" width="40" height="24" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="lane" style="--speed:48s;--phase:-2s">
+            <div>
+              <img src="/assets/enterprise-logos/denso-corporation.png" alt="" width="64" height="12" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/bayer.png" alt="" width="24" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/alibaba-group.png" alt="" width="64" height="8" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/larsen-toubro.png" alt="" width="24" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/merck-co.png" alt="" width="64" height="18" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/sony-group-corporation.png" alt="" width="64" height="11" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/turner-construction-company.png" alt="" width="64" height="18" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/lonza-group.png" alt="" width="64" height="11" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/cma-cgm-group.png" alt="" width="39" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/lufthansa-group.png" alt="" width="64" height="11" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/volvo-group.png" alt="" width="64" height="5" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/nutrien.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/whirlpool-corporation.png" alt="" width="64" height="21" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="lane" style="--speed:45s;--phase:-8s">
+            <div>
+              <img src="/assets/enterprise-logos/linde-plc.png" alt="" width="52" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/thermo-fisher-scientific.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/sysco-corporation.png" alt="" width="61" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/haier-smart-home.png" alt="" width="64" height="20" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/lg-electronics.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/cargill.png" alt="" width="53" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/cisco-systems.png" alt="" width="45" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/mcdonald-s-corporation.png" alt="" width="27" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/lockheed-martin.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/l-or-al.png" alt="" width="64" height="12" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/gensler.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/alcoa-corporation.png" alt="" width="26" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/psa-international.png" alt="" width="64" height="19" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="lane" style="--speed:53s;--phase:-14s">
+            <div>
+              <img src="/assets/enterprise-logos/hyundai-motor-company.png" alt="" width="64" height="8" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/a-p-moller-maersk.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/illinois-tool-works.png" alt="" width="64" height="22" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/cemex.png" alt="" width="64" height="11" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/vestas-wind-systems.png" alt="" width="64" height="12" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/danone.png" alt="" width="21" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/kuehne-nagel.png" alt="" width="64" height="13" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/schneider-electric.png" alt="" width="64" height="19" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/dhl-group.png" alt="" width="64" height="17" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/michelin.png" alt="" width="53" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/henkel.png" alt="" width="43" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/delta-air-lines.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/diageo.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="lane" style="--speed:41s;--phase:-1s">
+            <div>
+              <img src="/assets/enterprise-logos/the-kroger-co.png" alt="" width="64" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/fanuc-corporation.png" alt="" width="64" height="11" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/intel-corporation.png" alt="" width="61" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/mercadolibre-inc.png" alt="" width="26" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/asml-holding.png" alt="" width="64" height="18" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/hapag-lloyd.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/teva-pharmaceutical-industries.png" alt="" width="64" height="22" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/ericsson.png" alt="" width="27" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/unilever.png" alt="" width="22" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/hon-hai-precision-industry.png" alt="" width="64" height="12" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/arcelormittal.png" alt="" width="58" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/daimler-truck.png" alt="" width="64" height="5" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/anheuser-busch-inbev.png" alt="" width="64" height="12" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="lane" style="--speed:49s;--phase:-5s">
+            <div>
+              <img src="/assets/enterprise-logos/kubota-corporation.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/alstom.png" alt="" width="64" height="13" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/the-coca-cola-company.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/deere-company.png" alt="" width="36" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/veolia-environnement.png" alt="" width="64" height="15" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/archer-daniels-midland-company.png" alt="" width="32" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/northrop-grumman.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/iberdrola.png" alt="" width="64" height="16" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/hca-healthcare.png" alt="" width="53" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/deutsche-bahn.png" alt="" width="37" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/sodexo.png" alt="" width="64" height="20" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/tesco.png" alt="" width="64" height="18" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/petrobras.png" alt="" width="64" height="12" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="lane" style="--speed:46s;--phase:-10s">
+            <div>
+              <img src="/assets/enterprise-logos/pepsico.png" alt="" width="64" height="19" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/sonepar.png" alt="" width="64" height="15" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/midea-group.png" alt="" width="61" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/glencore.png" alt="" width="64" height="11" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/stryker-corporation.png" alt="" width="64" height="16" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/flex-ltd.png" alt="" width="58" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/hitachi-energy.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/safran.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/contemporary-amperex-technology.png" alt="" width="64" height="13" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/reckitt.png" alt="" width="46" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/accor.png" alt="" width="29" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/mars-incorporated.png" alt="" width="64" height="18" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/toyota-motor-corporation.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="lane" style="--speed:54s;--phase:-4s">
+            <div>
+              <img src="/assets/enterprise-logos/ryder-system.png" alt="" width="64" height="18" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/pirelli-c-s-p-a.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/inditex.png" alt="" width="64" height="13" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/jabil.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/mediterranean-shipping-company.png" alt="" width="27" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/jd-com.png" alt="" width="30" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/nokia-corporation.png" alt="" width="64" height="15" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/saudi-aramco.png" alt="" width="64" height="18" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/starbucks-corporation.png" alt="" width="23" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/at-t-inc.png" alt="" width="58" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/syngenta-group.png" alt="" width="64" height="19" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/asahi-group-holdings.png" alt="" width="61" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/bae-systems.png" alt="" width="64" height="6" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="lane" style="--speed:44s;--phase:-11s">
+            <div>
+              <img src="/assets/enterprise-logos/pfizer.png" alt="" width="58" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/cnh-industrial.png" alt="" width="41" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/the-boeing-company.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/verizon-communications.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/medtronic.png" alt="" width="64" height="10" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/flowserve-corporation.png" alt="" width="64" height="23" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/carrefour.png" alt="" width="37" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/nestl.png" alt="" width="23" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/equinix.png" alt="" width="49" height="24" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/nucor-corporation.png" alt="" width="64" height="8" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/dow-inc.png" alt="" width="64" height="22" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/daikin-industries.png" alt="" width="64" height="14" loading="lazy" decoding="async">
+              <img src="/assets/enterprise-logos/exxon-mobil-corporation.png" alt="" width="64" height="12" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </template>
+      </div>
+      <div class="invitation">
+        <p class="label">Global demand</p>
+        <h2 id="world-title">Compete for orders from <span>global enterprises.</span></h2>
+        <p>Find public requests for what you supply, even in markets where you have no sales team.</p>
+        <button type="button" class="button" data-notice aria-haspopup="dialog" hidden>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3h9l4 4v14H5V3h1M14 3v5h5M9 12h6m-6 4h4"/></svg>See a real buyer notice
+        </button>
+        <noscript><a class="button" href="https://www.find-tender.service.gov.uk/Notice/042958-2025">See a past UK buyer notice</a></noscript>
+      </div>
+      <button type="button" class="motion" aria-label="Pause moving logos" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6 4h4v16H6zm8 0h4v16h-4z"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6 3l14 9-14 9z"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <section class="night" id="matching" aria-labelledby="night-title">
+    <picture class="nightport">
+      <source media="(max-width: 985px)" srcset="/assets/harbor-small.webp">
+      <img src="/assets/harbor.webp" alt="" width="2172" height="724" loading="lazy">
+    </picture>
+    <div class="wrap pair">
+      <div class="brief-controls">
+        <p class="label">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20.7 14.7A9 9 0 0 1 9.3 3.3a9 9 0 1 0 11.4 11.4Z"/><path d="M17 2v7m-3.5-3.5h7"/></svg>
+          AI matching for your business
+        </p>
+        <h2 id="night-title">You call it a day.<br><span>Dash keeps looking.</span></h2>
+        <p>Set your minimum order and see what makes it to your morning shortlist.</p>
+        <div class="customize" hidden>
+          <label class="company">Your business name <span>(optional)</span>
+            <input id="company" type="text" maxlength="40" placeholder="Your company" autocomplete="off" dir="auto">
+          </label>
+          <label>What you supply
+            <select id="product">
+              <option value="0">Corrugated boxes</option>
+              <option value="1">Aluminum housings</option>
+              <option value="2">Cotton aprons</option>
+              <option value="3">Circuit boards</option>
+              <option value="4">Steel door frames</option>
+              <option value="5">Black pepper</option>
+            </select>
+          </label>
+          <label>Minimum order
+            <select id="minimum"></select>
+          </label>
+        </div>
+        <small class="demo-note">Interactive example. Your details stay on this page.</small>
+      </div>
+      <div class="report">
+        <div class="report-top">
+          <img src="/assets/apple-touch-icon.png" alt="Dash" width="44" height="44">
+          <div><small>Morning brief</small><h3 id="client" dir="auto">Your business</h3></div>
+          <span class="stamp">Sample</span>
+        </div>
+        <div id="findings" role="status" aria-atomic="true">
+          <div class="event"><time>02:14</time><div><strong id="discard">800 boxes set aside</strong><p id="reason">Below your 5,000 box minimum.</p></div></div>
+          <div class="event"><time>05:30</time><div><strong id="pick">10,000 corrugated boxes</strong><p id="why">Double-wall cartons for Austin, Texas. The quantity meets your minimum.</p></div></div>
+          <div class="event"><time>07:00</time><div><strong id="attention">One question before you quote</strong><p id="check">Can you deliver in four weeks?</p></div></div>
+        </div>
+        <a class="button open-match" href="#example">Review this match
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg>
+        </a>
+        <button class="button reset-limit" type="button" hidden>Try a lower minimum</button>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="mission" id="mission">
-  <div class="wrap mission-in">
-    <div>
-      <p class="eyebrow">Our mission</p>
-      <h2>Built for suppliers.</h2>
-    </div>
-    <div>
-      <p>Dash exists for suppliers, vendors, manufacturers, traders and independent B2B pros. Most smaller suppliers don't have the time or the team to build a sales system.</p>
-      <p>Our mission is to give them pioneering sales technology, so they can win bigger business and grow.</p>
-      <ul class="who"><li>Manufacturers</li><li>Traders</li><li>Wholesalers</li><li>Vendors</li><li>Independent B2B pros</li></ul>
-    </div>
-  </div>
-</section>
 
-<section class="industries" id="industries">
-  <div class="wrap">
-    <p class="eyebrow">100+ industries</p>
-    <h2>Make it or move it.<br>Dash finds the buyers.</h2>
-  </div>
-  <div class="marquee" id="marquee" aria-label="Industries and regions Dash serves">
-    <div class="row" data-dir="1"><div class="track"><span class="chip">Manufacturers</span><span class="chip">CNC Machine Shops</span><span class="chip">Packaging Suppliers</span><span class="chip">Steel Fabricators</span><span class="chip">Interior Design Studios</span><span class="chip">Architects</span><span class="chip">Commercial Contractors</span><span class="chip">Wholesale Distributors</span><span class="chip">Textile Mills</span><span class="chip">Industrial Machinery</span><span class="chip">Solar EPC</span><span class="chip">Custom Furniture</span><span class="chip">Food Co-Packers</span><span class="chip">HVAC Contractors</span><span class="chip">Electrical Switchgear</span><span class="chip">Logistics &amp; Freight</span><span class="chip">Medical Consumables</span><span class="chip">Specialty Chemicals</span><span class="chip">Plastic Injection Molding</span><span class="chip">Sheet Metal Works</span><span class="chip">Precision Engineering</span><span class="chip">Auto Components</span><span class="chip">Industrial Fasteners</span><span class="chip">Pumps &amp; Valves</span><span class="chip">Bearings &amp; Transmission</span><span class="chip">Hydraulics &amp; Pneumatics</span><span class="chip">Welding Supplies</span><span class="chip">Industrial Coatings</span><span class="chip">Paints &amp; Adhesives</span><span class="chip">Corrugated Boxes</span><span class="chip">Flexible Packaging</span><span class="chip">Labels &amp; Printing</span><span class="chip">Glass &amp; Glazing</span><span class="chip">Aluminum Extrusions</span><span class="chip">Doors &amp; Windows</span><span class="chip">Modular Kitchens</span><span class="chip">Flooring &amp; Tiles</span><span class="chip">Lighting Fixtures</span><span class="chip">Sanitaryware</span></div></div>
-    <div class="row" data-dir="-1"><div class="track"><span class="chip">Building Materials</span><span class="chip">Ready-Mix Concrete</span><span class="chip">Prefab Structures</span><span class="chip">Roofing Systems</span><span class="chip">Facade Engineering</span><span class="chip">Civil Contractors</span><span class="chip">MEP Contractors</span><span class="chip">Fire Safety Systems</span><span class="chip">Security &amp; Surveillance</span><span class="chip">Elevators &amp; Escalators</span><span class="chip">Water Treatment</span><span class="chip">Waste Management</span><span class="chip">Industrial Automation</span><span class="chip">Robotics Integrators</span><span class="chip">Control Panels</span><span class="chip">Cables &amp; Wires</span><span class="chip">Transformers</span><span class="chip">Batteries &amp; Storage</span><span class="chip">EV Charging</span><span class="chip">Wind &amp; Renewables</span><span class="chip">Generators &amp; Power</span><span class="chip">Apparel Manufacturers</span><span class="chip">Home Textiles</span><span class="chip">Technical Textiles</span><span class="chip">Leather Goods</span><span class="chip">Footwear</span><span class="chip">Jewelry Makers</span><span class="chip">Handicrafts &amp; Decor</span><span class="chip">Promotional Products</span><span class="chip">Office Furniture</span><span class="chip">Hospitality Supplies</span><span class="chip">Commercial Kitchens</span><span class="chip">Bakery Ingredients</span><span class="chip">Spices &amp; Seasonings</span><span class="chip">Beverage Bottlers</span><span class="chip">Dairy Processors</span><span class="chip">Frozen Foods</span><span class="chip">Fresh Produce Exporters</span><span class="chip">Agri Inputs</span></div></div>
-    <div class="row" data-dir="1"><div class="track"><span class="chip">Seeds &amp; Fertilizers</span><span class="chip">Animal Feed</span><span class="chip">Pharma Distributors</span><span class="chip">Nutraceuticals</span><span class="chip">Diagnostics &amp; Labs</span><span class="chip">Hospital Equipment</span><span class="chip">Dental Supplies</span><span class="chip">Cosmetics &amp; Personal Care</span><span class="chip">FMCG Traders</span><span class="chip">Stationery &amp; Paper</span><span class="chip">Pulp &amp; Paper Mills</span><span class="chip">Rubber Products</span><span class="chip">Ceramics &amp; Pottery</span><span class="chip">Metal Castings</span><span class="chip">Forging Units</span><span class="chip">Tool &amp; Die Makers</span><span class="chip">3D Printing Bureaus</span><span class="chip">Electronics Assembly</span><span class="chip">PCB Manufacturers</span><span class="chip">IT Hardware Resellers</span><span class="chip">Telecom Infrastructure</span><span class="chip">Cold Chain Operators</span><span class="chip">Warehousing</span><span class="chip">Customs Brokers</span><span class="chip">Freight Forwarders</span><span class="chip">Marine Supplies</span><span class="chip">Aerospace Components</span><span class="chip">Defense Suppliers</span><span class="chip">Mining Equipment</span><span class="chip">Oil &amp; Gas Services</span><span class="chip">Event &amp; Exhibition Builders</span><span class="chip">Signage &amp; Displays</span><span class="chip">Uniforms &amp; Workwear</span><span class="chip">Safety Equipment (PPE)</span><span class="chip">Cleaning Supplies</span><span class="chip">Facility Management</span><span class="chip">Landscaping &amp; Outdoor</span><span class="chip">Trading Houses</span></div></div>
-    <div class="row geo" data-dir="-1"><div class="track"><span class="chip chip-geo"><i class="dot"></i>North America</span><span class="chip chip-geo"><i class="dot"></i>Europe</span><span class="chip chip-geo"><i class="dot"></i>South America</span><span class="chip chip-geo"><i class="dot"></i>Asia &amp; India</span><span class="chip chip-geo"><i class="dot"></i>Middle East</span><span class="chip chip-geo"><i class="dot"></i>Africa</span><span class="chip chip-geo"><i class="dot"></i>Oceania</span><span class="chip chip-geo"><i class="dot"></i>Global Buyer Discovery</span></div></div>
-  </div>
-  <div class="wrap"><p class="sub center">North America, Europe, South America, Asia and more. Dash finds buyers worldwide.</p></div>
-</section>
-
-<section class="sources" id="sources">
-  <div class="wrap grid2">
-    <div>
-      <p class="eyebrow">Hundreds of sources</p>
-      <h2>Demand is everywhere.<br>Dash watches it.</h2>
-      <p class="sub">Dash scans hundreds of public sources. It spots buyers when they show intent. More sources get added all the time.</p>
-      <a class="btn btn-ghost" href="https://wa.me/917703808101?text=Hi%20Dash" target="_blank" rel="noopener">See what Dash finds</a>
+  <section class="wrap pair section journey" id="how" aria-labelledby="how-title">
+    <div id="mission" class="steps">
+      <p class="label">How it works</p>
+      <h2 id="how-title">Your price. <br>Your call.</h2>
+      <ol>
+        <li><h3>Give Dash your brief</h3><p>Send "Hi Dash" on WhatsApp. Share what you make or sell, the orders you take and where you deliver.</p></li>
+        <li><h3>Choose which buyers to pursue</h3><p>Dash checks public requests against your catalog. You see why a request fits and choose Pursue or Skip.</p></li>
+        <li><h3>Review the offer before it goes out</h3><p>Dash drafts the quote and helps you follow up. If the buyer asks for a discount, you review the reply and decide how far to go.</p></li>
+      </ol>
+      <a class="button plain" target="_blank" rel="noopener" href="https://wa.me/917703808101?text=Hi%20Dash"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg><span>Find buyers on WhatsApp</span></a>
     </div>
-    <ul class="src-list">
-      <li class="reveal"><div class="src-main"><b>Government &amp; procurement portals</b><small>SAM.gov, UK Contracts Finder, Find a Tender, World Bank, TED Europa</small></div><span>Public tenders and RFQs</span></li>
-      <li class="reveal"><div class="src-main"><b>Industry Forums</b><small>SignForums, ElectricianTalk, ContractorTalk</small></div><span>People asking for suppliers</span></li>
-      <li class="reveal"><div class="src-main"><b>Trade blogs &amp; publications</b><small>IndustryWeek, Packaging World, Food Processing</small></div><span>New projects and expansions</span></li>
-      <li class="reveal"><div class="src-main"><b>Social media</b><small>LinkedIn, X, Facebook</small></div><span>Real-time buying signals</span></li>
-      <li class="reveal"><div class="src-main"><b>Open web demand</b><small>Thomasnet, Alibaba RFQs, Global Sources, Kompass</small></div><span>Directories and listings</span></li>
+    <div id="example" class="example" tabindex="-1" role="region" aria-label="Try a sample request">
+      <div class="exchange">
+        <div class="sender">
+          <img src="/assets/apple-touch-icon.png" width="42" height="42" alt="">
+          <strong>Dash</strong>
+          <span id="demo-name" dir="auto">WhatsApp example</span>
+        </div>
+        <div class="conversation">
+          <div class="reply" aria-live="polite" aria-atomic="true">
+            <small id="sector">Packaging</small>
+            <h3 id="request">10,000 corrugated boxes</h3>
+            <p id="details">A retailer needs double-wall cartons, 18 × 12 × 12 inches, delivered to Austin, Texas in four weeks.</p>
+            <p id="question">Can you quote by Friday?</p>
+          </div>
+          <div class="choices" data-choice>
+            <button type="button" data-pursue><svg class="icon check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /> </svg> Pursue</button>
+            <button type="button" data-skip><svg class="icon x" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg> Skip</button>
+          </div>
+          <div class="outcome" hidden>
+            <button type="button" data-counter hidden>Try a negotiation</button>
+            <button type="button" data-replay><svg class="icon rotate-ccw" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /> </svg> Try again</button>
+          </div>
+        </div>
+      </div>
+      <div class="switcher">
+        <button aria-label="Previous sample request" type="button" data-prev><svg class="icon arrow-left" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /> </svg></button>
+        <span>Sample <span id="position">1</span> of 6</span>
+        <button aria-label="Next sample request" type="button" data-next><svg class="icon arrow-right" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /> </svg></button>
+      </div>
+      <p class="caption">Sample conversation. Nothing is sent.</p>
+    </div>
+  </section>
+
+  <section id="industries" class="industries">
+    <div class="wrap pair section">
+      <picture>
+          <source media="(max-width: 985px)" srcset="/assets/supplies-small.webp">
+          <img class="stock" alt="Industrial bearings, fasteners, packaging and textiles" src="/assets/supplies.webp" width="920" height="920" loading="lazy">
+        </picture>
+      <div class="finder">
+        <p class="label">Industries</p>
+        <h2>What do you supply?</h2>
+        <p class="description">Tell Dash what you supply and where you can deliver. Dash looks for buyer requests that fit.</p>
+        <div class="search">
+          <svg class="icon search" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /> </svg><input type="search" id="find" placeholder="Search 1,000+ industries" aria-label="Search 1,000+ industries" aria-controls="sectors">
+        </div>
+        <div class="directory" id="marquee">
+          <ul id="sectors" tabindex="0" aria-label="Supplier categories">
+          <li>3D Printing Bureaus</li>
+          <li>Aerospace Components</li>
+          <li>Agri Inputs</li>
+          <li>Aluminum Extrusions</li>
+          <li>Animal Feed</li>
+          <li>Apparel Manufacturers</li>
+          <li>Architects</li>
+          <li>Auto Components</li>
+          <li>Bakery Ingredients</li>
+          <li>Batteries &amp; Storage</li>
+          <li>Bearings &amp; Transmission</li>
+          <li>Beverage Bottlers</li>
+          <li>Building Materials</li>
+          <li>CNC Machine Shops</li>
+          <li>Cables &amp; Wires</li>
+          <li>Ceramics &amp; Pottery</li>
+          <li>Civil Contractors</li>
+          <li>Cleaning Supplies</li>
+          <li>Cold Chain Operators</li>
+          <li>Commercial Contractors</li>
+          <li>Commercial Kitchens</li>
+          <li>Control Panels</li>
+          <li>Corrugated Boxes</li>
+          <li>Cosmetics &amp; Personal Care</li>
+          <li>Custom Furniture</li>
+          <li>Customs Brokers</li>
+          <li>Dairy Processors</li>
+          <li>Defense Suppliers</li>
+          <li>Dental Supplies</li>
+          <li>Diagnostics &amp; Labs</li>
+          <li>Doors &amp; Windows</li>
+          <li>EV Charging</li>
+          <li>Electrical Switchgear</li>
+          <li>Electronics Assembly</li>
+          <li>Elevators &amp; Escalators</li>
+          <li>Event &amp; Exhibition Builders</li>
+          <li>FMCG Traders</li>
+          <li>Facade Engineering</li>
+          <li>Facility Management</li>
+          <li>Fire Safety Systems</li>
+          <li>Flexible Packaging</li>
+          <li>Flooring &amp; Tiles</li>
+          <li>Food Co-Packers</li>
+          <li>Footwear</li>
+          <li>Forging Units</li>
+          <li>Freight Forwarders</li>
+          <li>Fresh Produce Exporters</li>
+          <li>Frozen Foods</li>
+          <li>Generators &amp; Power</li>
+          <li>Glass &amp; Glazing</li>
+          <li>HVAC Contractors</li>
+          <li>Handicrafts &amp; Decor</li>
+          <li>Home Textiles</li>
+          <li>Hospital Equipment</li>
+          <li>Hospitality Supplies</li>
+          <li>Hydraulics &amp; Pneumatics</li>
+          <li>IT Hardware Resellers</li>
+          <li>Industrial Automation</li>
+          <li>Industrial Coatings</li>
+          <li>Industrial Fasteners</li>
+          <li>Industrial Machinery</li>
+          <li>Interior Design Studios</li>
+          <li>Jewelry Makers</li>
+          <li>Labels &amp; Printing</li>
+          <li>Landscaping &amp; Outdoor</li>
+          <li>Leather Goods</li>
+          <li>Lighting Fixtures</li>
+          <li>Logistics &amp; Freight</li>
+          <li>MEP Contractors</li>
+          <li>Manufacturers</li>
+          <li>Marine Supplies</li>
+          <li>Medical Consumables</li>
+          <li>Metal Castings</li>
+          <li>Mining Equipment</li>
+          <li>Modular Kitchens</li>
+          <li>Nutraceuticals</li>
+          <li>Office Furniture</li>
+          <li>Oil &amp; Gas Services</li>
+          <li>PCB Manufacturers</li>
+          <li>Packaging Suppliers</li>
+          <li>Paints &amp; Adhesives</li>
+          <li>Pharma Distributors</li>
+          <li>Plastic Injection Molding</li>
+          <li>Precision Engineering</li>
+          <li>Prefab Structures</li>
+          <li>Promotional Products</li>
+          <li>Pulp &amp; Paper Mills</li>
+          <li>Pumps &amp; Valves</li>
+          <li>Ready-Mix Concrete</li>
+          <li>Robotics Integrators</li>
+          <li>Roofing Systems</li>
+          <li>Rubber Products</li>
+          <li>Safety Equipment (PPE)</li>
+          <li>Sanitaryware</li>
+          <li>Security &amp; Surveillance</li>
+          <li>Seeds &amp; Fertilizers</li>
+          <li>Sheet Metal Works</li>
+          <li>Signage &amp; Displays</li>
+          <li>Solar EPC</li>
+          <li>Specialty Chemicals</li>
+          <li>Spices &amp; Seasonings</li>
+          <li>Stationery &amp; Paper</li>
+          <li>Steel Fabricators</li>
+          <li>Technical Textiles</li>
+          <li>Telecom Infrastructure</li>
+          <li>Textile Mills</li>
+          <li>Tool &amp; Die Makers</li>
+          <li>Trading Houses</li>
+          <li>Transformers</li>
+          <li>Uniforms &amp; Workwear</li>
+          <li>Warehousing</li>
+          <li>Waste Management</li>
+          <li>Water Treatment</li>
+          <li>Welding Supplies</li>
+          <li>Wholesale Distributors</li>
+          <li>Wind &amp; Renewables</li>
+          </ul>
+        </div>
+        <p role="status" id="result"></p>
+        <a class="button plain" target="_blank" rel="noopener" href="https://wa.me/917703808101?text=Hi%20Dash"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg><span>Tell Dash what you sell</span></a>
+        <a class="context-link write-brief" href="/suppliers/">Write a supplier brief</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sources" id="sources">
+    <div class="wrap pair section">
+      <div>
+        <p class="label">Buyer sources</p>
+        <h2>Where buyers <br>ask for quotes.</h2>
+        <p class="description">Dash looks for public requests that fit your business. You may also spot leads in trade news, forums or private marketplaces. These can require a manual check or your own account.</p>
+        <a class="context-link" href="/coverage/">Check source coverage</a>
+        <svg class="routes" aria-hidden="true" viewBox="0 0 480 154" fill="none" stroke="currentColor">
+          <path d="M0 145h473M0 117h473M0 89h473M0 61h473M0 33h473M0 5h473" opacity=".24" stroke-dasharray="2 5"/>
+          <g stroke-width="2" class="paths">
+            <path pathLength="1" d="M8 33H95C150 33 155 89 212 89H450"/>
+            <path pathLength="1" d="M8 89H450"/>
+            <path pathLength="1" d="M8 145H150C216 145 227 89 283 89H450"/>
+            <path pathLength="1" d="M8 5H182C259 5 266 89 348 89H450"/>
+            <path pathLength="1" d="M8 117H87C130 117 140 89 187 89H450"/>
+          </g>
+          <g fill="currentColor"><circle cx="8" cy="5" r="4"/><circle cx="8" cy="33" r="4"/><circle cx="8" cy="89" r="4"/><circle cx="8" cy="117" r="4"/><circle cx="8" cy="145" r="4"/></g>
+          <circle cx="450" cy="89" r="22"/><circle cx="450" cy="89" r="13" fill="currentColor"/>
+        </svg>
+      </div>
+      <ul class="signals">
+        <li><svg class="icon landmark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18v-7" /> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /> <path d="M14 18v-7" /> <path d="M18 18v-7" /> <path d="M3 22h18" /> <path d="M6 18v-7" /> </svg><div><h3>Public procurement</h3><p>SAM.gov, UK Contracts Finder, Find a Tender, World Bank</p></div></li>
+        <li><svg class="icon messages-square" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /> <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /> </svg><div><h3>Industry Forums</h3><p>SignForums, ElectricianTalk, ContractorTalk</p></div></li>
+        <li><svg class="icon newspaper" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /> </svg><div><h3>Trade publications</h3><p>IndustryWeek, Packaging World, Food Processing</p></div></li>
+        <li><svg class="icon radio" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16.247 7.761a6 6 0 0 1 0 8.478" /> <path d="M19.075 4.933a10 10 0 0 1 0 14.134" /> <path d="M4.925 19.067a10 10 0 0 1 0-14.134" /> <path d="M7.753 16.239a6 6 0 0 1 0-8.478" /> <circle cx="12" cy="12" r="2" /> </svg><div><h3>Social media</h3><p>LinkedIn, X, Facebook</p><small>Check posts directly on the platform.</small></div></li>
+        <li><svg class="icon globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /> </svg><div><h3>Trade directories and marketplaces</h3><p>Thomasnet, Alibaba RFQs, Global Sources, Kompass</p><small>Some requests require a supplier account.</small></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="plug-in" class="wrap pair section procurement">
+    <div>
+      <p class="label">For enterprise procurement</p>
+      <h2>Send a request to matching suppliers.</h2>
+      <p class="description">Tell us which procurement tool you use. We'll confirm whether Dash can route your RFQs, RFPs or RFIs to eligible suppliers via MCP or API.</p>
+      <button class="button" type="button" data-open-connector aria-haspopup="dialog">Request a connector <svg class="icon plug" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-5" /> <path d="M15 8V2" /> <path d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z" /> <path d="M9 8V2" /> </svg></button>
+      <noscript><a href="mailto:hello@getdashnow.com">Email a connector request</a></noscript>
+    </div>
+    <ul class="connectors" aria-label="Procurement tools you can ask about">
+        <li class="conn"><span class="conn-logo"><img src="/assets/connectors/sap-ariba.png" alt="" width="60" height="30" loading="lazy"></span><span class="nm">SAP Ariba</span></li>
+        <li class="conn"><span class="conn-logo"><img src="/assets/connectors/coupa.png" alt="" width="120" height="33" loading="lazy"></span><span class="nm">Coupa</span></li>
+        <li class="conn"><span class="conn-logo"><img src="/assets/connectors/oracle.png" alt="" width="120" height="16" loading="lazy"></span><span class="nm">Oracle Fusion</span></li>
+        <li class="conn"><span class="conn-logo"><img src="/assets/connectors/workday.png" alt="" width="85" height="34" loading="lazy"></span><span class="nm">Workday</span></li>
+        <li class="conn"><span class="conn-logo"><img src="/assets/connectors/jaggaer.png" alt="" width="120" height="12" loading="lazy"></span><span class="nm">Jaggaer</span></li>
+        <li class="conn"><span class="conn-logo"><img src="/assets/connectors/ivalua.png" alt="" width="34" height="34" loading="lazy"></span><span class="nm">Ivalua</span></li>
+        <li class="conn"><span class="conn-logo"><img src="/assets/connectors/gep.png" alt="" width="24" height="24" loading="lazy"></span><span class="nm">GEP SMART</span></li>
+        <li class="conn"><span class="conn-logo"><img src="/assets/connectors/netsuite.png" alt="" width="94" height="34" loading="lazy"></span><span class="nm">NetSuite</span></li>
+        <li class="conn"><span class="conn-logo"><img src="/assets/connectors/dynamics-365.png" alt="" width="96" height="34" loading="lazy"></span><span class="nm">Dynamics 365</span></li>
+        <li class="conn"><span class="conn-logo"><img src="/assets/connectors/odoo.png" alt="" width="106" height="34" loading="lazy"></span><span class="nm">Odoo</span></li>
     </ul>
-  </div>
-</section>
+  </section>
 
-<section class="how" id="how">
-  <div class="wrap">
-    <p class="eyebrow">How it works</p>
-    <h2>You talk. Dash closes.</h2>
-    <ol class="steps">
-      <li class="card reveal"><span class="num">1</span><h3>Tell Dash what you sell</h3><p>Send a WhatsApp message. Share your products, prices and where you deliver.</p></li>
-      <li class="card reveal"><span class="num">2</span><h3>Dash finds real buyers</h3><p>Dash finds live buyer requirements and qualifies each one.</p></li>
-      <li class="card reveal"><span class="num">3</span><h3>You approve deals</h3><p>Pick the deals you want to pursue. Skip the rest.</p></li>
-      <li class="card reveal"><span class="num">4</span><h3>Dash closes them</h3><p>Dash handles proposals, follow-ups and negotiations through to closure.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="soon" id="dedicated-ai-sales-rep">
-  <div class="wrap">
-    <div class="feature reveal">
-      <span class="badge">Coming soon</span>
+  <aside id="dedicated-ai-sales-rep" class="wrap soon" aria-label="Early access">
+    <div>
+      <p class="label">Coming soon</p>
       <h2>Dedicated AI Sales Rep</h2>
-      <p>Your own dedicated AI sales rep with its own phone number, WhatsApp, and email. Handles hundreds of deals a week - from pre-qualification and qualification to follow-ups and quote negotiation.</p>
-      <a class="btn btn-lime" href="https://wa.me/917703808101?text=Hi%20Dash%2C%20put%20me%20on%20the%20early%20access%20list%20for%20the%20Dedicated%20AI%20Sales%20Rep." target="_blank" rel="noopener">Get early access on WhatsApp</a>
-      <div class="glow" aria-hidden="true"></div>
+      <p>A sales rep for your business with a dedicated phone number, WhatsApp and email to reach buyers and follow up on your quotes.</p>
     </div>
-  </div>
-</section>
+    <a class="button lime" target="_blank" rel="noopener" href="https://wa.me/917703808101?text=Hi%20Dash%2C%20put%20me%20on%20the%20early%20access%20list%20for%20the%20Dedicated%20AI%20Sales%20Rep."><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg><span>Get early access on WhatsApp</span></a>
+  </aside>
 
-<section class="plug" id="plug-in">
-  <div class="wrap">
-    <div class="plug-card">
-      <p class="eyebrow">For enterprise procurement</p>
-      <h2>Plug into the Dash network</h2>
-      <p class="sub">Connect Dash to your procurement tool via MCP or API. When a new RFQ, RFP, or RFI opens, Dash routes it straight to matching suppliers and sends responses back into your workflow.</p>
-      <ul class="conn-grid" aria-label="Procurement and ERP connectors"><li class="conn"><span class="conn-logo"><img src="/assets/connectors/sap-ariba.png" alt="SAP Ariba logo" width="60" height="30" loading="lazy"></span><span class="nm">SAP Ariba</span></li><li class="conn"><span class="conn-logo"><img src="/assets/connectors/coupa.png" alt="Coupa logo" width="120" height="33" loading="lazy"></span><span class="nm">Coupa</span></li><li class="conn"><span class="conn-logo"><img src="/assets/connectors/oracle.png" alt="Oracle Fusion logo" width="120" height="16" loading="lazy"></span><span class="nm">Oracle Fusion</span></li><li class="conn"><span class="conn-logo"><img src="/assets/connectors/workday.png" alt="Workday logo" width="85" height="34" loading="lazy"></span><span class="nm">Workday</span></li><li class="conn"><span class="conn-logo"><img src="/assets/connectors/jaggaer.png" alt="Jaggaer logo" width="120" height="12" loading="lazy"></span><span class="nm">Jaggaer</span></li><li class="conn"><span class="conn-logo"><img src="/assets/connectors/ivalua.png" alt="Ivalua logo" width="34" height="34" loading="lazy"></span><span class="nm">Ivalua</span></li><li class="conn"><span class="conn-logo"><img src="/assets/connectors/gep.png" alt="GEP SMART logo" width="24" height="24" loading="lazy"></span><span class="nm">GEP SMART</span></li><li class="conn"><span class="conn-logo"><img src="/assets/connectors/netsuite.png" alt="NetSuite logo" width="94" height="34" loading="lazy"></span><span class="nm">NetSuite</span></li><li class="conn"><span class="conn-logo"><img src="/assets/connectors/dynamics-365.png" alt="Dynamics 365 logo" width="96" height="34" loading="lazy"></span><span class="nm">Dynamics 365</span></li><li class="conn"><span class="conn-logo"><img src="/assets/connectors/odoo.png" alt="Odoo logo" width="106" height="34" loading="lazy"></span><span class="nm">Odoo</span></li></ul>
-      <button class="btn btn-primary btn-lg" type="button" data-open-connector>Request a connector</button>
-      <p class="plug-note">Every request your team opens becomes a new order for a Dash supplier.</p>
+  <section class="wrap pair section questions">
+    <div><h2>Before you start</h2><a class="context-link" href="/answers/">All supplier questions</a></div>
+    <div>
+      <details><summary>Who is Dash for? <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="M12 5v14" /> </svg></summary><p>Dash is a B2B distribution service for manufacturers, traders, wholesalers and other suppliers selling to businesses.</p></details>
+      <details><summary>What happens when I open WhatsApp? <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="M12 5v14" /> </svg></summary><p>You'll see "Hi Dash" ready to send. Send it to start. Dash will ask about your business and what you supply.</p></details>
+      <details><summary>Is a buyer request exclusive to me? <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="M12 5v14" /> </svg></summary><p>No. Multiple suppliers can qualify for the same request. You decide whether to send a quote. The buyer decides who wins the order.</p></details>
+      <details><summary>How does AI help find buyers? <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="M12 5v14" /> </svg></summary><p>Dash uses AI to understand what you supply and help screen public requests against your business profile. It checks for new opportunities even when you're offline. Sources update at different times. A match is an invitation to review a request, and several suppliers may qualify.</p></details>
+      <details><summary>Who approves a proposal? <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="M12 5v14" /> </svg></summary><p>You do. Review the price, delivery date and terms before you approve a proposal or message to a buyer.</p></details>
+      <details><summary>How does Dash use my messages? <svg class="icon plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="M12 5v14" /> </svg></summary><p>Dash uses messages to provide its B2B distribution service. They are never used to train shared or general-purpose AI models. Read the <a href="/privacy/">Privacy Policy</a>.</p></details>
     </div>
-  </div>
-</section>
-
-<section class="final">
-  <div class="wrap center">
-    <img src="/assets/dash-mark-512.png" alt="Dash" width="72" height="72" class="final-mark">
-    <h2>Your next order is out there.<br>Dash will close it.</h2>
-    <a class="btn btn-primary btn-lg" href="https://wa.me/917703808101?text=Hi%20Dash" target="_blank" rel="noopener"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg>Start on WhatsApp</a>
-    <p class="note">No account needed. Just say hi.</p>
-  </div>
-</section>
+  </section>
+  <section class="final">
+    <div class="wrap">
+      <h2>Put Dash to work for <bdi id="closing-name">you</bdi>.</h2>
+      <a class="button lime" target="_blank" rel="noopener" href="https://wa.me/917703808101?text=Hi%20Dash"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg><span>Start on WhatsApp</span></a>
+    </div>
+  </section>
 </main>
-<dialog class="modal" id="connector-modal" aria-labelledby="cm-title">
-  <div class="modal-in">
-    <button class="m-x" type="button" aria-label="Close" data-close>&times;</button>
-    <form novalidate>
-      <h3 id="cm-title">Request a connector</h3>
-      <p class="m-sub">Tell us who you are. We'll email you connector details.</p>
-      <label class="field"><span>Name</span><input name="name" type="text" required autocomplete="name"></label>
-      <label class="field"><span>Work email</span><input name="email" type="email" required autocomplete="email"></label>
-      <label class="field"><span>Organization</span><input name="organization" type="text" required autocomplete="organization"></label>
-      <p class="m-err" role="alert" hidden></p>
-      <button class="btn btn-primary" type="submit">Send request</button>
-    </form>
-    <div class="m-done" hidden>
-      <div class="m-check" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#0B0B1F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <h3>Request received</h3>
-      <p class="m-sub">Thanks - we've noted your interest and will email you connector details shortly.</p>
-      <button class="btn btn-primary" type="button" data-close>Close</button>
-    </div>
+
+<dialog id="connector-modal" aria-labelledby="cm-title">
+  <button type="button" aria-label="Close" data-close><svg class="icon x" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg></button>
+  <h2 id="cm-title">Request a connector</h2>
+  <form>
+    <p>We'll email you about connecting your procurement tool.</p>
+    <label>Name<input name="name" required autocomplete="name" maxlength="200" pattern=".*\S.*"></label>
+    <label>Work email<input name="email" type="email" required autocomplete="email" maxlength="200"></label>
+    <label>Organization<input name="organization" required autocomplete="organization" maxlength="200" pattern=".*\S.*"></label>
+    <small>See how Dash uses your details in our <a href="/privacy/" target="_blank" rel="noopener">Privacy Policy</a>.</small>
+    <p class="error" role="alert" hidden></p>
+    <button class="button submit" type="submit">Send request</button>
+  </form>
+  <div class="thanks" hidden>
+    <h3>Request received</h3>
+    <p>We'll email you about the connector.</p>
+    <button class="button" type="button" data-close>Close</button>
   </div>
 </dialog>
 
-<footer class="foot">
-  <div class="wrap foot-in">
-    <a href="/" class="foot-brand" aria-label="Dash home"><span class="logo-pill"><img src="/assets/dash-lockup-nav.png" alt="Dash" width="113" height="39"></span></a>
-    <div class="foot-links">
-      <a href="mailto:hello@getdashnow.com">hello@getdashnow.com</a>
-      <a href="/privacy/">Privacy Policy</a>
-      <a href="/terms/">Terms of Service</a>
-      <a href="https://wa.me/917703808101?text=Hi%20Dash" target="_blank" rel="noopener">WhatsApp</a>
-    </div>
-    <p class="copy">© 2026 Dash. All rights reserved.</p>
+<dialog class="notice" aria-labelledby="notice-title">
+  <button type="button" aria-label="Close notice" data-close><svg class="icon x" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /> </svg></button>
+  <p class="label">Public notice · Closed</p>
+  <h2 id="notice-title">Packaging and soft consumables</h2>
+  <p class="notice-by">Leidos Supply Limited · United Kingdom<br>Published 24 July 2025</p>
+  <p>Leidos asked suppliers for ideas on meeting its packaging needs. It estimated a total of <strong>£29 million to £73 million</strong> over up to four years, depending on demand.</p>
+  <p><strong>What a supplier could do</strong><br>At this stage a packaging company could share its capabilities and help shape the requirements.</p>
+  <p class="notice-fine">Feedback closed on 31 July 2025. The amount was an estimate for the full program. The buyer published an award notice on 30 March 2026.</p>
+  <a target="_blank" rel="noopener" href="https://www.find-tender.service.gov.uk/Notice/042958-2025">Read the original UK government notice</a>
+  <p><a href="/buyer-notices/#notice-042958-2025">See what happened next</a></p>
+</dialog>
+
+<footer>
+  <nav class="wrap browse" aria-label="Explore Dash">
+    <a href="/suppliers/">For suppliers</a>
+    <a href="/how-it-works/">How it works</a>
+    <a href="/buyer-notices/">Buyer request examples</a>
+    <a href="/coverage/">Sources and coverage</a>
+    <a href="/answers/">Answers</a>
+    <a href="/about/">About Dash</a>
+  </nav>
+  <div class="wrap foot">
+    <a class="brand" href="/" aria-label="Dash home"><img src="/assets/dash-lockup-nav.png" width="384" height="132" alt="Dash"></a>
+    <a href="mailto:hello@getdashnow.com">hello@getdashnow.com</a>
+    <a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a>
+    <a href="https://wa.me/917703808101?text=Hi%20Dash" target="_blank" rel="noopener">WhatsApp</a>
+    <small>© 2026 Dash. All rights reserved.</small>
   </div>
 </footer>
-<script src="/script.js" defer></script>
+<script src="/assets/industries.js" defer></script>
+<script src="/script.js?v=2" defer></script>
 </body>
 </html>

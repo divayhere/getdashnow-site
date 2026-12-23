@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "source": "UK Find a Tender",
+  "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "scope": "Archived release examples. A null field is unknown. No active offers.",
+  "records": [
+    {
+      "notice_id": "042958-2025",
+      "process_id": "ocds-h6vhtk-0565e2",
+      "published": "2025-07-24",
+      "trade": "Packaging",
+      "source_url": "https://www.find-tender.service.gov.uk/Notice/042958-2025",
+      "record_kind": "historical example",
+      "source_stage": "Market consultation",
+      "source_summary": "Leidos was exploring packaging requirements. The feedback period ended on 31 July 2025.",
+      "supplier_interpretation": "The consultation led to a tender that closed on 25 September 2025. The buyer published an award notice on 30 March 2026.",
+      "reviewed": "2026-12-23",
+      "action": "reference only",
+      "supplier_eligibility": null,
+      "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-0565e2",
+      "latest": "029165-2026",
+      "history": [
+        {
+          "id": "042958-2025",
+          "published": "2025-07-24T17:19:26+01:00",
+          "tags": [
+            "planning"
+          ],
+          "url": "https://www.find-tender.service.gov.uk/Notice/042958-2025"
+        },
+        {
+          "id": "048201-2025",
+          "published": "2025-08-12T17:43:35+01:00",
+          "tags": [
+            "tender"
+          ],
+          "url": "https://www.find-tender.service.gov.uk/Notice/048201-2025"
+        },
+        {
+          "id": "029165-2026",
+          "published": "2026-03-30T14:45:31+01:00",
+          "tags": [
+            "award",
+            "contract"
+          ],
+          "url": "https://www.find-tender.service.gov.uk/Notice/029165-2026"
+        }
+      ],
+      "status": "complete",
+      "deadline": "2025-09-25T12:00:00+01:00",
+      "versions": 3,
+      "archive_url": "https://getdashnow.com/buyer-notices/#notice-042958-2025",
+      "buyer": "Leidos Supply Limited"
+    },
+    {
+      "notice_id": "016598-2026",
+      "process_id": "ocds-h6vhtk-05124c",
+      "published": "2026-02-24",
+      "trade": "Uniforms and textiles",
+      "source_url": "https://www.find-tender.service.gov.uk/Notice/016598-2026",
+      "record_kind": "historical example",
+      "source_stage": "Contract details",
+      "source_summary": "The record describes a textiles framework with eight lots. The first covers non-clinical uniforms and workwear.",
+      "supplier_interpretation": "A uniform supplier can study the lot structure for a future bid. This award record is not an invitation to join.",
+      "reviewed": "2026-12-23",
+      "action": "reference only",
+      "supplier_eligibility": null,
+      "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-05124c",
+      "latest": "016598-2026",
+      "history": [
+        {
+          "id": "020953-2025",
+          "published": "2025-05-13T16:03:48+01:00",
+          "tags": [
+            "planning"
+          ],
+          "url": "https://www.find-tender.service.gov.uk/Notice/020953-2025"
+        },
+        {
+          "id": "023596-2025",
+          "published": "2025-05-21T09:58:33+01:00",
+          "tags": [
+            "planning"
+          ],
+          "url": "https://www.find-tender.service.gov.uk/Notice/023596-2025"
+        },
+        {
+          "id": "046359-2025",
+          "published": "2025-08-06T09:02:19+01:00",
+          "tags": [
+            "planningUpdate"
+          ],
+          "url": "https://www.find-tender.service.gov.uk/Notice/046359-2025"
+        },
+        {
+          "id": "046362-2025",
+          "published": "2025-08-06T09:04:00+01:00",
+          "tags": [
+            "planningUpdate"
+          ],
+          "url": "https://www.find-tender.service.gov.uk/Notice/046362-2025"
+        },
+        {
+          "id": "048142-2025",
+          "published": "2025-08-12T15:57:58+01:00",
+          "tags": [
+            "tender"
+          ],
+          "url": "https://www.find-tender.service.gov.uk/Notice/048142-2025"
+        },
+        {
+          "id": "083071-2025",
+          "published": "2025-12-15T17:25:30Z",
+          "tags": [
+            "award",
+            "contract"
+          ],
+          "url": "https://www.find-tender.service.gov.uk/Notice/083071-2025"
+        },
+        {
+          "id": "016598-2026",
+          "published": "2026-02-24T15:56:00Z",
+          "tags": [
+            "award",
+            "contract"
+          ],
+          "url": "https://www.find-tender.service.gov.uk/Notice/016598-2026"
+        }
+      ],
+      "status": "complete",
+      "deadline": "2025-09-15T15:00:00+01:00",
+      "versions": 4,
+      "archive_url": "https://getdashnow.com/buyer-notices/#notice-016598-2026",
+      "buyer": "Supply Chain Coordination Limited"
+    },
+    {
+      "notice_id": "083221-2025",
+      "process_id": "ocds-h6vhtk-05f66e",
+      "published": "2025-12-16",
+      "trade": "Electronics and machining",
+      "source_url": "https://www.find-tender.service.gov.uk/Notice/083221-2025",
+      "record_kind": "historical example",
+      "source_stage": "Contract details",
+      "source_summary": "The buyer purchased a CNC router for making circuit boards. A contract was signed on 12 December 2025.",
+      "supplier_interpretation": "A shop selling finished circuit boards could match the keywords. The actual purchase is equipment, and the contract has already been awarded.",
+      "reviewed": "2026-12-23",
+      "action": "reference only",
+      "supplier_eligibility": null,
+      "source": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-05f66e",
+      "latest": "083221-2025",
+      "history": [
+        {
+          "id": "083221-2025",
+          "published": "2025-12-16T10:48:52Z",
+          "tags": [
+            "award",
+            "contract"
+          ],
+          "url": "https://www.find-tender.service.gov.uk/Notice/083221-2025"
+        }
+      ],
+      "status": "complete",
+      "deadline": null,
+      "versions": 1,
+      "archive_url": "https://getdashnow.com/buyer-notices/#notice-083221-2025",
+      "buyer": "UK Research and Innovation"
+    }
+  ]
+}

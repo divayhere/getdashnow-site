@@ -1,5 +1,3 @@
-# getdashnow.com
+# Dash
 
-Static site for https://getdashnow.com, published by GitHub Pages from `main`.
-
-Codex handoff doc: [docs/CODEX_HANDOFF.md](docs/CODEX_HANDOFF.md)
+Static website for [getdashnow.com](https://getdashnow.com/).

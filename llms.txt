@@ -1,0 +1,20 @@
+# Dash
+
+> Dash is a B2B distribution service that matches public buyer requests to suppliers and helps them prepare quotes. Matches arrive on WhatsApp. Suppliers approve each quote and buyer message. Multiple suppliers may qualify. The Dedicated AI Sales Rep is coming soon.
+
+## Supplier resources
+
+- [Home](https://getdashnow.com/): Dash uses AI to match public buyer requests to what you supply. Get matches on WhatsApp, decide which ones to pursue and approve each quote.
+- [For suppliers](https://getdashnow.com/suppliers/): Write a supplier brief, set order preferences and see how Dash matches public buyer requests to your business on WhatsApp.
+- [How it works](https://getdashnow.com/how-it-works/): Follow an example from AI matching on WhatsApp to a quote, a discount request and your approval. See when to pursue an order or skip it.
+- [Buyer request examples](https://getdashnow.com/buyer-notices/): See three closed UK procurement notices. Check what each buyer wanted, how the request changed and when a supplier should skip it.
+- [Sources and coverage](https://getdashnow.com/coverage/): Check public tenders, marketplace RFQs and buyer signals. Learn how to verify deadlines, cross-border eligibility and the scope of Dash industry search.
+- [Answers](https://getdashnow.com/answers/): Get answers about Dash buyer matching, WhatsApp messages, quotes, approvals, privacy, opt-outs and early access to the Dedicated AI Sales Rep.
+- [About Dash](https://getdashnow.com/about/): Learn what Dash does for suppliers, how AI helps find public buyer requests, who approves offers and how to contact the team.
+- [Privacy Policy](https://getdashnow.com/privacy/): Learn how Dash uses your business details and WhatsApp messages, and how to request a copy or deletion of your data.
+- [Terms of Service](https://getdashnow.com/terms/): Read the terms for using Dash to find buyers, review proposals and receive business messages on WhatsApp.
+
+## Reference
+
+- [Service and page directory](https://getdashnow.com/dash.json)
+- [Closed UK buyer examples with source history](https://getdashnow.com/buyer-notices/examples.json)
